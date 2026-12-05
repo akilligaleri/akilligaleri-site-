@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BLOCK MERGE – Gizlilik Politikası</title>
+<meta name="description" content="BLOCK MERGE gizlilik politikası: uygulama kişisel veri toplamaz, paylaşmaz ve kullanıcıyı takip etmez.">
+<style>
+:root{--bg1:#0d142b;--bg2:#08303b;--text:#eff7ff;--muted:#b8ccd8;--accent:#5cd1cc;--card:rgba(255,255,255,.06);--line:rgba(255,255,255,.12)}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.65;color:var(--text);background:linear-gradient(180deg,var(--bg1),var(--bg2)) fixed;min-height:100vh}
+main{max-width:760px;margin:0 auto;padding:40px 20px 64px}
+h1{margin:0 0 6px;font-size:1.9rem;line-height:1.2;background:linear-gradient(90deg,#a8dbf7,#5cd1cc,#b3a3f0);-webkit-background-clip:text;background-clip:text;color:transparent}
+.meta{color:var(--muted);margin:0 0 24px}
+h2{font-size:1.2rem;margin:32px 0 10px;color:var(--accent)}
+.summary{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 20px}
+.summary ul{margin:0;padding-left:1.2em}
+.table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+table{width:100%;border-collapse:collapse;margin:8px 0;font-size:.95rem;min-width:520px}
+th,td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line)}
+th{color:var(--muted);font-weight:600}
+code{font-size:.9em;background:rgba(255,255,255,.08);padding:1px 6px;border-radius:6px;word-break:break-all}
+a{color:var(--accent)}
+nav.lang{text-align:right;font-size:.9rem;margin-bottom:10px}
+footer{margin-top:48px;color:var(--muted);font-size:.9rem;border-top:1px solid var(--line);padding-top:16px}
+</style>
+</head>
+<body>
+<main>
+<nav class="lang"><a href="privacy-policy-en.html" hreflang="en">English</a></nav>
+<h1>Gizlilik Politikası</h1>
+<p class="meta">BLOCK MERGE (iOS ve iPadOS) · Yürürlük tarihi: 5 Aralık 2026 · Uygulama sürümü 1.0.0</p>
+
+<div class="summary">
+<p><strong>Kısaca:</strong></p>
+<ul>
+<li>BLOCK MERGE hiçbir kişisel veri <strong>toplamaz</strong>, bize veya üçüncü taraflara <strong>göndermez</strong> ve <strong>paylaşmaz</strong>.</li>
+<li>Uygulamada <strong>reklam</strong>, <strong>analiz (analytics)</strong> ve <strong>takip (tracking)</strong> yoktur; üçüncü taraf yazılım kitaplığı (SDK) kullanılmaz.</li>
+<li>Uygulama <strong>internete bağlanmaz</strong>, <strong>hesap istemez</strong> ve cihazınızda <strong>hiçbir izin</strong> (konum, kamera, fotoğraflar, kişiler, bildirim vb.) talep etmez.</li>
+<li>Oyun ilerlemeniz yalnızca <strong>kendi cihazınızda</strong> saklanır.</li>
+</ul>
+</div>
+
+<h2>1. Bu politika neyi kapsar?</h2>
+<p>Bu politika, iPhone ve iPad için yayımlanan BLOCK MERGE bulmaca oyununu (“Uygulama”) kapsar. Uygulamayı geliştiren taraf bu metinde “biz” olarak anılır.</p>
+
+<h2>2. Topladığımız veriler</h2>
+<p>Hiçbirini. Uygulama ad, e-posta, telefon numarası, konum, cihaz kimliği, reklam kimliği (IDFA), kişiler, fotoğraflar, kullanım istatistikleri veya çökme raporları gibi hiçbir veriyi toplamaz ve hiçbir sunucuya göndermez. Uygulamanın kodunda ağ bağlantısı kuran bir bölüm bulunmaz.</p>
+
+<h2>3. Yalnızca cihazınızda saklanan bilgiler</h2>
+<p>Oyunun çalışması için aşağıdaki bilgiler <strong>yalnızca cihazınızda</strong>, Uygulamanın kendi korumalı alanında saklanır. Bu bilgilere biz erişemeyiz.</p>
+<div class="table-wrap">
+<table>
+<thead><tr><th>Bilgi</th><th>Nerede</th><th>Neden</th></tr></thead>
+<tbody>
+<tr><td>Devam eden oyunun durumu (tahta, parçalar, skor, kalan Geri Al / Yenile hakları)</td><td>Uygulamanın Application Support klasöründe <code>savedGame.json</code> dosyası. iOS veri koruması ile şifrelenmiş olarak yazılır.</td><td>Kaldığınız yerden devam edebilmeniz için</td></tr>
+<tr><td>En yüksek skor ve son tamamlanan oyunun skoru</td><td>Uygulamanın yerel ayarları (UserDefaults)</td><td>Rekorunuzu ve istatistiklerinizi göstermek için</td></tr>
+<tr><td>Öğreticinin tamamlanıp tamamlanmadığı</td><td>Uygulamanın yerel ayarları (UserDefaults)</td><td>Öğreticiyi her açılışta yeniden göstermemek için</td></tr>
+</tbody>
+</table>
+</div>
+<p>Kayıt dosyası okunamazsa (bozulmuşsa), Uygulama onu aynı klasörde <code>savedGame.corrupt.json</code> adıyla kenara alır ve yeni oyun başlatır. Bu dosya da cihazınızdan çıkmaz.</p>
+<p>Bu yerel veriler, cihazınızın iCloud veya bilgisayar yedeklemesi açıksa, Apple’ın yedekleme sistemi tarafından cihaz yedeğinize dahil edilebilir. Yedekleme sizin ve Apple’ın kontrolündedir; biz bu yedeklere erişemeyiz.</p>
+<p>Uygulama, Apple’ın gizlilik bildirimi (<code>PrivacyInfo.xcprivacy</code>) içinde UserDefaults kullanımını “yalnızca uygulamanın kendi verisine erişim” (CA92.1) gerekçesiyle beyan eder.</p>
+
+<h2>4. Verilerin paylaşılması</h2>
+<p>Veri toplamadığımız için hiçbir veriyi satmaz, kiralamaz veya üçüncü taraflarla paylaşmayız.</p>
+
+<h2>5. Reklam, analiz ve takip</h2>
+<ul>
+<li><strong>Reklam:</strong> Uygulamada reklam gösterilmez.</li>
+<li><strong>Analiz:</strong> Uygulamada analiz veya ölçüm aracı yoktur.</li>
+<li><strong>Takip:</strong> Uygulama sizi başka şirketlerin uygulamaları veya web siteleri arasında takip etmez. App Tracking Transparency izni istenmez.</li>
+<li><strong>Üçüncü taraf hizmetler:</strong> Uygulama üçüncü taraf SDK, oturum açma, ödeme veya bulut hizmeti içermez. Uygulama içi satın alma yoktur.</li>
+</ul>
+
+<h2>6. Apple tarafından sağlanan bilgiler</h2>
+<p>Cihaz ayarlarınızda “Analizleri Paylaş / Uygulama Geliştiricileriyle Paylaş” seçeneğini açtıysanız, Apple çökme raporları ve toplu kullanım istatistikleri gibi bilgileri anonim olarak geliştiricilere sunabilir. Bu süreç Apple tarafından, sizin tercihinize göre yürütülür ve Apple’ın gizlilik politikasına tabidir. Uygulamanın kendisi bu bilgileri toplamaz.</p>
+
+<h2>7. Verilerinizi silme</h2>
+<p>Duraklat menüsündeki <strong>Yeni Oyun</strong> seçeneği mevcut oyunu sıfırlar; kayıt dosyası yeni oyunla değiştirilir (en yüksek skor korunur). Uygulamayı cihazınızdan sildiğinizde oyun kaydı, skorlar ve ayarlar dahil Uygulamaya ait tüm yerel veriler silinir.</p>
+
+<h2>8. Çocukların gizliliği</h2>
+<p>Uygulama hiçbir yaş grubundan kişisel veri toplamaz. Bu nedenle çocuklardan da bilerek veya bilmeyerek veri toplanmaz.</p>
+
+<h2>9. Güvenlik</h2>
+<p>Oyun kaydı, iOS’un dosya veri koruması (<em>ilk kilit açılışına kadar tam koruma</em>) ile şifrelenerek yazılır. Veriler cihazdan çıkmadığı için aktarım sırasında oluşabilecek riskler söz konusu değildir.</p>
+
+<h2>10. Değişiklikler</h2>
+<p>Uygulamanın veri kullanımı değişirse (örneğin yeni bir özellik eklenirse) bu politikayı güncelleriz ve güncel yürürlük tarihini bu sayfada belirtiriz.</p>
+
+<h2>11. İletişim</h2>
+<p>Gizlilikle ilgili sorularınız için: <a href="mailto:otomatatr@gmail.com?subject=BLOCK%20MERGE%20Gizlilik">otomatatr@gmail.com</a></p>
+
+<footer>
+<p><a href="support.html">Destek</a> · <a href="privacy-policy-en.html" hreflang="en">Privacy Policy (English)</a></p>
+</footer>
+</main>
+</body>
+</html>
