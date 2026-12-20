@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Star Gates – Destek / Support</title>
+<meta name="description" content="Star Gates destek sayfası: oyun hakkında, sıkça sorulan sorular, sorun giderme ve iletişim. Star Gates support: about, FAQ, troubleshooting and contact.">
+<style>
+  :root { --bg:#070a14; --card:#0f1424; --line:#1e2740; --text:#e9edf7; --muted:#9aa6c2; --accent:#ffc238; --cyan:#59d9ff; }
+  * { box-sizing:border-box; }
+  html { -webkit-text-size-adjust:100%; }
+  body { margin:0; background:var(--bg); color:var(--text); font:16px/1.6 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+  body::before { content:""; position:fixed; inset:0; z-index:-1; background:radial-gradient(60% 40% at 15% 0%, rgba(89,217,255,.14), transparent 70%), radial-gradient(50% 40% at 100% 100%, rgba(255,194,56,.10), transparent 70%); }
+  .wrap { max-width:820px; margin:0 auto; padding:24px 20px 64px; padding-left:max(20px, env(safe-area-inset-left)); padding-right:max(20px, env(safe-area-inset-right)); }
+  header { display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap; }
+  .brand { font-weight:800; letter-spacing:.12em; font-size:20px; }
+  .brand span { color:var(--accent); }
+  .lang { display:flex; border:1px solid var(--line); border-radius:999px; overflow:hidden; }
+  .lang button { background:none; border:0; color:var(--muted); font:600 14px/1 inherit; padding:10px 16px; cursor:pointer; min-height:40px; }
+  .lang button[aria-pressed="true"] { background:var(--accent); color:#1a1300; }
+  h1 { font-size:clamp(28px, 6vw, 40px); line-height:1.15; margin:28px 0 8px; }
+  h2 { font-size:22px; margin:40px 0 12px; color:var(--cyan); }
+  p, li { color:var(--text); }
+  .lead { color:var(--muted); font-size:18px; margin-top:0; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:18px 20px; margin:12px 0; }
+  details { background:var(--card); border:1px solid var(--line); border-radius:14px; margin:10px 0; }
+  summary { cursor:pointer; padding:14px 18px; font-weight:600; list-style:none; }
+  summary::-webkit-details-marker { display:none; }
+  summary::after { content:"+"; float:right; color:var(--accent); font-weight:700; }
+  details[open] summary::after { content:"–"; }
+  details > div { padding:0 18px 14px; color:var(--muted); }
+  ul { padding-left:20px; }
+  a { color:var(--accent); }
+  .mail { display:inline-block; margin-top:6px; padding:12px 18px; border-radius:12px; background:var(--accent); color:#1a1300; font-weight:700; text-decoration:none; word-break:break-all; }
+  footer { margin-top:48px; color:var(--muted); font-size:14px; border-top:1px solid var(--line); padding-top:16px; }
+  [data-lang] { display:none; }
+  html[lang="tr"] [data-lang="tr"], html[lang="en"] [data-lang="en"] { display:block; }
+  html[lang="tr"] span[data-lang="tr"], html[lang="en"] span[data-lang="en"] { display:inline; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand">STAR <span>GATES</span></div>
+    <div class="lang" role="group" aria-label="Dil / Language">
+      <button type="button" data-set="tr" aria-pressed="true">Türkçe</button>
+      <button type="button" data-set="en" aria-pressed="false">English</button>
+    </div>
+  </header>
+
+  <!-- ===================== TÜRKÇE ===================== -->
+  <main data-lang="tr" lang="tr">
+    <h1>Star Gates Destek</h1>
+    <p class="lead">Boşluğu kaydır, kapıdan geç. iPhone için tek parmakla oynanan bir uzay arcade oyunu.</p>
+
+    <h2>Oyun hakkında</h2>
+    <div class="card">
+      <p>Star Gates'te gemin kendi kendine, belirli bir rota üzerinde uçar. Yolunu enerji bariyerleri keser. Senin görevin, en yakın bariyerdeki boşluğu parmağınla sağa sola kaydırıp beş şeritten doğru olana, yani tam geminin önüne getirmektir. Oyun ilerledikçe hız artar ve yeni bariyer türleri gelir.</p>
+      <ul>
+        <li><strong>Kaydır:</strong> en yakın bariyerin boşluğunu taşı.</li>
+        <li><strong>Dokun:</strong> çift namlulu atış yap. Atışlar bariyerlerden geçemez, yalnızca boşluktan geçer.</li>
+        <li><strong>Basılı tut:</strong> gemi hızlanır, puan çarpanın yükselir.</li>
+      </ul>
+      <p>500 metreden sonra rotana gök taşları, 800 metreden sonra uzaylı gemileri çıkar. Her oyunda 3 hakkın vardır.</p>
+    </div>
+
+    <h2>Sıkça sorulan sorular</h2>
+    <details><summary>Oyun internet bağlantısı gerektiriyor mu?</summary>
+      <div>Hayır. Star Gates tamamen çevrimdışı çalışır; uçak modunda da oynayabilirsin.</div></details>
+    <details><summary>Oyunda reklam veya uygulama içi satın alma var mı?</summary>
+      <div>Hayır. Oyunda reklam ve uygulama içi satın alma bulunmaz.</div></details>
+    <details><summary>Puan nasıl hesaplanıyor?</summary>
+      <div>Puan uçtuğun mesafeyle birlikte artar ve geminin hızına göre bir çarpanla büyür (çarpan, skorun altında “×1,4” gibi görünür). Geçtiğin her bariyer ve vurduğun her hedef ek puan verir: büyük gök taşları küçüklerden daha çok puan verir, uzaylı gemileri sabit puan verir. Çarparak yok ettiğin hedefler puan vermez.</div></details>
+    <details><summary>Bir hakkım gidince ne oluyor?</summary>
+      <div>Oyun durur ve kaç hakkın kaldığı gösterilir. Hazır olduğunda “DEVAM”a dokunarak kaldığın yerden sürdürürsün. Üçüncü çarpışmada oyun biter.</div></details>
+    <details><summary>Hızlanma (boost) nasıl çalışıyor?</summary>
+      <div>Parmağını ekranda kaydırmadan basılı tut. Kısa bir an sonra gemi hızlanır, egzozlar parlar. Parmağını kaldırınca gemi normal hızına döner. Daha yüksek hız daha yüksek puan çarpanı demektir, ama tepki süren de kısalır.</div></details>
+    <details><summary>Öğreticiyi yeniden oynayabilir miyim?</summary>
+      <div>Evet. Ana menüde dişli simgesine (Ayarlar) dokun ve “ÖĞRETİCİYİ OYNAT”ı seç.</div></details>
+    <details><summary>Rekorlarım nerede saklanıyor? Telefon değiştirince taşınır mı?</summary>
+      <div>Rekorun, istatistiklerin ve ayarların yalnızca cihazında saklanır. Oyun bunları herhangi bir sunucuya göndermez. Oyunu silersen bu bilgiler de silinir. Cihazının yedeğinden geri yükleme yaparsan, iOS'un uygulama verileriyle birlikte geri gelebilirler.</div></details>
+    <details><summary>Oyun hangi dilleri destekliyor?</summary>
+      <div>Türkçe ve İngilizce. Oyun, cihazının dil ayarına göre otomatik olarak Türkçe ya da İngilizce açılır.</div></details>
+
+    <h2>Kullanım ve sorun giderme</h2>
+    <div class="card">
+      <ul>
+        <li><strong>Ses gelmiyor:</strong> ana menüdeki hoparlör simgesinin açık olduğundan emin ol. Oyun sesleri, telefonun sessiz modunu (yan düğme) dikkate alır; sessiz moddayken ses duyulmaz. Ses seviyesini yan tuşlardan artır.</li>
+        <li><strong>Titreşim hissetmiyorum:</strong> ana menüdeki titreşim simgesini ya da Ayarlar'daki “Titreşim” seçeneğini aç. Ayrıca iPhone'unun Ayarlar &gt; Ses ve Dokunuş bölümündeki sistem titreşimlerinin açık olduğunu kontrol et.</li>
+        <li><strong>Gemi bariyere çarpıyor ama boşluğu kaydırdım:</strong> yalnızca geminin önündeki en yakın bariyer kaydırılabilir. Boşluğun, bariyer gemiye ulaşmadan önce doğru şeride oturmuş olması gerekir. Hak gittiğinde çıkan ipucu, boşluğun nerede olması gerektiğini söyler.</li>
+        <li><strong>Atışlarım hedefe gitmiyor:</strong> atışlar geminin baktığı yönde düz gider ve bariyerlerden geçemez. Hedef bir bariyerin arkasındaysa önce boşluğu atış hattına getir.</li>
+        <li><strong>Efektler çok yoğun geliyor:</strong> iPhone'unda Ayarlar &gt; Erişilebilirlik &gt; Hareket &gt; “Hareketi Azalt”ı açarsan oyun ekran sarsıntısını ve bazı efektleri azaltır.</li>
+        <li><strong>İstatistikleri sıfırlamak istiyorum:</strong> Ayarlar'da “İSTATİSTİKLERİ SIFIRLA”ya iki kez dokun.</li>
+        <li><strong>Oyun takılıyor veya kapanıyor:</strong> oyunu uygulama değiştiriciden kapatıp yeniden aç, iPhone'unu yeniden başlat ve iOS'un güncel olduğundan emin ol. Sorun sürerse aşağıdaki adresten bize yaz; iPhone modelini, iOS sürümünü ve sorunun ne zaman çıktığını eklemen çok yardımcı olur.</li>
+      </ul>
+    </div>
+
+    <h2>İletişim</h2>
+    <div class="card">
+      <p>Soru, öneri ve hata bildirimleri için:</p>
+      <a class="mail" href="mailto:otodatatr@gmail.com?subject=Star%20Gates%20Destek">otodatatr@gmail.com</a>
+    </div>
+  </main>
+
+  <!-- ===================== ENGLISH ===================== -->
+  <main data-lang="en" lang="en">
+    <h1>Star Gates Support</h1>
+    <p class="lead">Slide the gap, fly the gate. A one-finger space arcade game for iPhone.</p>
+
+    <h2>About the game</h2>
+    <div class="card">
+      <p>In Star Gates your ship flies on its own along a set route. Energy barriers block its way. Your job is to slide the gap in the nearest barrier left or right into the right one of five lanes, right in front of the ship. As you go on, the speed rises and new barrier types appear.</p>
+      <ul>
+        <li><strong>Slide:</strong> move the gap of the nearest barrier.</li>
+        <li><strong>Tap:</strong> fire the twin cannons. Shots cannot pass through barriers, only through the gap.</li>
+        <li><strong>Hold:</strong> the ship boosts and your score multiplier rises.</li>
+      </ul>
+      <p>From 500 m asteroids appear on your route, and from 800 m alien ships. Every run has 3 lives.</p>
+    </div>
+
+    <h2>Frequently asked questions</h2>
+    <details><summary>Does the game need an internet connection?</summary>
+      <div>No. Star Gates works fully offline; you can even play in Airplane Mode.</div></details>
+    <details><summary>Are there ads or in-app purchases?</summary>
+      <div>No. The game has no ads and no in-app purchases.</div></details>
+    <details><summary>How is the score calculated?</summary>
+      <div>Your score grows with the distance you fly, scaled by a multiplier based on the ship's speed (shown under the score, e.g. “×1.4”). Every barrier you pass and every target you shoot down adds points: bigger asteroids are worth more than small ones, and alien ships are worth a fixed amount. Targets you ram give no points.</div></details>
+    <details><summary>What happens when I lose a life?</summary>
+      <div>The game pauses and shows how many lives you have left. Tap “CONTINUE” when you are ready to carry on from where you were. The third crash ends the run.</div></details>
+    <details><summary>How does the boost work?</summary>
+      <div>Hold your finger on the screen without sliding. After a short moment the ship speeds up and its exhaust flares. Lift your finger and it returns to normal speed. A higher speed means a higher score multiplier, but also less time to react.</div></details>
+    <details><summary>Can I replay the tutorial?</summary>
+      <div>Yes. Tap the gear icon (Settings) on the main menu and choose “PLAY TUTORIAL”.</div></details>
+    <details><summary>Where are my records stored? Do they move to a new phone?</summary>
+      <div>Your best score, statistics and settings are stored only on your device. The game never sends them to any server. Deleting the game deletes them too. If you restore your device from a backup, iOS may restore them along with other app data.</div></details>
+    <details><summary>Which languages are supported?</summary>
+      <div>Turkish and English. The game opens in Turkish or English automatically, following your device's language.</div></details>
+
+    <h2>How to use and troubleshooting</h2>
+    <div class="card">
+      <ul>
+        <li><strong>No sound:</strong> make sure the speaker icon on the main menu is on. Game audio respects the phone's silent mode (side switch); in silent mode you will not hear it. Turn the volume up with the side buttons.</li>
+        <li><strong>No haptics:</strong> turn on the haptics icon on the main menu or “Haptics” in Settings. Also check that system haptics are on in your iPhone's Settings &gt; Sounds &amp; Haptics.</li>
+        <li><strong>The ship hits a barrier although I slid the gap:</strong> only the nearest barrier in front of the ship can be slid, and its gap must be in the right lane before the barrier reaches the ship. The hint shown after a crash tells you where the gap had to be.</li>
+        <li><strong>My shots miss:</strong> shots fly straight ahead in the ship's direction and cannot pass through barriers. If a target is behind a barrier, first bring the gap into the line of fire.</li>
+        <li><strong>The effects feel too intense:</strong> turn on Settings &gt; Accessibility &gt; Motion &gt; “Reduce Motion” on your iPhone and the game reduces screen shake and some effects.</li>
+        <li><strong>I want to reset my statistics:</strong> tap “RESET STATISTICS” in Settings twice.</li>
+        <li><strong>The game stutters or closes:</strong> close the game from the app switcher and open it again, restart your iPhone and make sure iOS is up to date. If the problem continues, write to us at the address below; your iPhone model, iOS version and when the problem happens help a lot.</li>
+      </ul>
+    </div>
+
+    <h2>Contact</h2>
+    <div class="card">
+      <p>For questions, suggestions and bug reports:</p>
+      <a class="mail" href="mailto:otodatatr@gmail.com?subject=Star%20Gates%20Support">otodatatr@gmail.com</a>
+    </div>
+  </main>
+
+  <footer>
+    <span data-lang="tr">Star Gates · Destek sayfası</span><span data-lang="en">Star Gates · Support page</span>
+  </footer>
+</div>
+<script>
+  (function () {
+    var root = document.documentElement;
+    function setLang(l) {
+      root.lang = l;
+      document.querySelectorAll('.lang button').forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.set === l ? 'true' : 'false'); });
+      try { localStorage.setItem('sg-lang', l); } catch (e) {}
+    }
+    document.querySelectorAll('.lang button').forEach(function (b) { b.addEventListener('click', function () { setLang(b.dataset.set); }); });
+    var q = new URLSearchParams(location.search).get('lang');
+    var saved = null; try { saved = localStorage.getItem('sg-lang'); } catch (e) {}
+    var nav = (navigator.language || 'tr').toLowerCase().indexOf('tr') === 0 ? 'tr' : 'en';
+    setLang(q === 'tr' || q === 'en' ? q : (saved || nav));
+  })();
+</script>
+</body>
+</html>
